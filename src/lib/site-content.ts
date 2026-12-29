@@ -63,6 +63,14 @@ export const techProjects: Project[] = [
     github: "https://github.com/Sabeena31/vehicle-service-management-system",
     tags: ["Frontend", "Web app", "Group project"],
   },
+  {
+    title: "TrustShare — Secure File Sharing Platform",
+    description:
+      "A cybersecurity-focused full-stack secure file-sharing platform built with SQLite, JWT authentication, and Argon2 password hashing.",
+    live: "https://trust-share-puce.vercel.app/",
+    liveLabel: "Live Demo",
+    tags: ["Cybersecurity", "React / Vite", "FastAPI / Python"],
+  },
 ];
 
 export const designProjects: Project[] = [
