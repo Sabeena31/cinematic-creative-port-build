@@ -89,9 +89,9 @@ function Index() {
               {profile.bio}
             </p>
             <p className="mt-10 max-w-2xl text-sm leading-relaxed text-muted-foreground md:text-base">
-              Based in {profile.location}. I move between two ways of working — the analytical side of
-              security and governance, and the craft side of interface and product design — and the
-              projects below are grouped that way.
+              Based in {profile.location}. My interests span cybersecurity, software and product
+              engineering, UI/UX, technology integration and business-oriented technology solutions,
+              with an appreciation for the user needs and business context behind them.
             </p>
           </div>
         </div>
@@ -155,7 +155,7 @@ function Index() {
       <section id="focus" className="scroll-mt-24 border-t border-border">
         <div className="mx-auto max-w-[110rem] px-6 py-24 md:px-12 md:py-36">
           <span className="label-mono">Focus areas</span>
-          <div className="mt-12 grid gap-px border border-border bg-border md:grid-cols-3">
+          <div className="mt-12 grid gap-px border border-border bg-border md:grid-cols-2">
             {focusAreas.map((f) => (
               <div key={f.index} className="bg-background p-8 md:p-10">
                 <span className="font-mono text-xs text-primary">{f.index}</span>
@@ -190,6 +190,9 @@ function Index() {
                   </h3>
                   <p className="mt-2 font-mono text-[11px] tracking-[0.18em] uppercase text-primary">
                     {e.org}
+                  </p>
+                  <p className="mt-3 font-mono text-[10px] tracking-[0.14em] uppercase text-muted-foreground">
+                    {e.meta}
                   </p>
                 </div>
                 <div className="md:col-span-6">
@@ -231,12 +234,12 @@ function Index() {
         <div className="mx-auto max-w-[110rem] px-6 py-24 md:px-12 md:py-36">
           <span className="label-mono">Skills</span>
           <h2 className="mt-4 max-w-3xl text-[clamp(1.9rem,5.5vw,4rem)] leading-[0.98] font-medium tracking-[-0.03em]">
-            Three toolkits,
+            Four toolkits,
             <br />
-            one practice.
+            one perspective.
           </h2>
 
-          <div className="mt-14 grid gap-px border border-border bg-border md:grid-cols-3">
+          <div className="mt-14 grid gap-px border border-border bg-border md:grid-cols-2">
             {skillGroups.map((g) => (
               <div key={g.title} className="bg-background p-8 md:p-12">
                 <div className="flex items-baseline gap-4">
